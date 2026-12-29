@@ -113,6 +113,17 @@
     },
     {
       "@type": "Person",
+      "name": "SANE",
+      "jobTitle": "Dancehall Artist",
+      "homeLocation": { "@type": "Place", "name": "Trinidad and Tobago" },
+      "worksFor": { "@id": "https://itscodeway.com/#organization" },
+      "sameAs": [
+        "https://open.spotify.com/artist/56rcsrgX3v0IAuoxr4V7A6",
+        "https://instagram.com/sanemusiq"
+      ]
+    },
+    {
+      "@type": "Person",
       "name": "DJ Prime",
       "jobTitle": "DJ & Media Personality",
       "homeLocation": { "@type": "Place", "name": "United Kingdom" },
@@ -260,6 +271,8 @@ a{color:inherit;text-decoration:none;}
 .nav-back{white-space:nowrap;}
 .nav-links a:hover{color:var(--gold);}
 .nav-toggle{display:none;}
+.nav-menu-only{display:none;}
+.nav-links.open .nav-menu-only{display:block;}
 
 /* ===== hero ===== */
 .hero{position:relative;overflow:hidden;}
@@ -491,11 +504,24 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
 /* Nav collapses to the hamburger menu a bit earlier than the general
    mobile breakpoint below — with the added "Distribute Your Music" link,
    the full nav-links row no longer fits down to 760px without wrapping. */
-@media(max-width:1400px){
+@media(max-width:1760px){
   .nav-links{display:none;}
   .nav-links.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 22px 16px;}
   .nav-links.open a{padding:14px 0;border-bottom:1px solid var(--line-soft);}
   .nav-toggle{display:flex;background:transparent;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;align-items:center;justify-content:center;color:var(--ink);cursor:pointer;font-size:18px;}
+}
+/* Mobile header: keep logo + Book + hamburger on one row (Submit a Beat and
+   the Code Way INC link live in the hamburger menu / footer on small screens). */
+@media(max-width:900px){
+  .nav-back,.nav-beat{display:none;}
+  .nav{gap:10px;}
+}
+@media(max-width:600px){
+  .shows .btn{white-space:normal;max-width:100%;text-align:center;padding:14px 18px;font-size:14px;}
+}
+@media(max-width:420px){
+  .nav .btn-sm{font-size:12px;padding:10px 12px;}
+  .brand-name{font-size:17px;}
 }
 @media(max-width:760px){
   .wrap{padding:0 22px;}
@@ -603,9 +629,10 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
         <a href="https://codewaydistro.com">Distribute Your Music</a>
         <a href="#beats">Submit a Beat</a>
         <a href="#book">Contact</a>
+        <a href="https://codewayinc.com" target="_blank" rel="noopener" class="nav-menu-only">← Code Way INC</a>
       </div>
       <a class="nav-back" href="https://codewayinc.com" target="_blank" rel="noopener">← Code Way INC</a>
-      <a class="btn btn-gold btn-sm" href="#beats">Submit a Beat</a>
+      <a class="btn btn-gold btn-sm nav-beat" href="#beats">Submit a Beat</a>
       <button class="btn btn-gold btn-sm" onclick="goBook()">Book a Performer</button>
       <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
     </nav>
@@ -632,7 +659,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
     </div>
     <div class="proof">
       <div class="proof-item">
-        <div class="proof-num"><span class="hot">670K+</span></div>
+        <div class="proof-num"><span class="hot">800K+</span></div>
         <div class="proof-label">Monthly Spotify listeners</div>
       </div>
       <div class="proof-item">
@@ -640,7 +667,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
         <div class="proof-label">Combined social audience</div>
       </div>
       <div class="proof-item">
-        <div class="proof-num">7</div>
+        <div class="proof-num">11</div>
         <div class="proof-label">Artists &amp; DJs available</div>
       </div>
       <div class="proof-item">
@@ -684,7 +711,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
     <div class="roster-group-head">
       <h3 class="roster-group-title">Artists</h3>
       <span class="roster-line"></span>
-      <span class="roster-count">05</span>
+      <span class="roster-count">06</span>
     </div>
     <div class="roster-grid artists">
       <article class="card" data-type="artist">
@@ -710,7 +737,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
           <div class="card-role">Bouyon Artist · Sint Maarten / Atlanta</div>
           <div class="card-stats">
             <div><div class="stat-num"><a class="stat-link" href="https://open.spotify.com/artist/1KKODhZL6H6AoHOaoOvxSh" target="_blank" rel="noopener">132.2K</a></div><div class="stat-label">Monthly Listeners</div></div>
-            <div><div class="stat-num"><a class="stat-link" href="https://instagram.com/brghollywood" target="_blank" rel="noopener">—</a></div><div class="stat-label">IG Followers</div></div>
+            <div><div class="stat-num"><a class="stat-link" href="https://instagram.com/brghollywood" target="_blank" rel="noopener">14.8K</a></div><div class="stat-label">IG Followers</div></div>
           </div>
           <div class="card-actions">
             <button class="btn btn-gold" data-book="BRG Hollywood">Book BRG</button>
@@ -741,7 +768,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
           <h3 class="card-name">Tha Fatha</h3>
           <div class="card-role">Soca Artist · Trinidad &amp; Tobago / Miami 🇹🇹</div>
           <div class="card-stats">
-            <div><div class="stat-num"><a class="stat-link" href="https://open.spotify.com/artist/6Nnnxrya0GqNZ5KHDgktoh" target="_blank" rel="noopener">—</a></div><div class="stat-label">Monthly Listeners</div></div>
+            <div><div class="stat-num"><a class="stat-link" href="https://open.spotify.com/artist/6Nnnxrya0GqNZ5KHDgktoh" target="_blank" rel="noopener">4.5K</a></div><div class="stat-label">Monthly Listeners</div></div>
             <div><div class="stat-num"><a class="stat-link" href="https://instagram.com/thefatha" target="_blank" rel="noopener">—</a></div><div class="stat-label">IG Followers</div></div>
           </div>
           <div class="card-actions">
@@ -757,12 +784,28 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
           <h3 class="card-name">Twin Sanity</h3>
           <div class="card-role">Caribbean Artist · Trinidad &amp; Tobago / USA 🇹🇹🇺🇸</div>
           <div class="card-stats">
-            <div><div class="stat-num"><a class="stat-link" href="https://open.spotify.com/artist/6BXDSuZj9ATCDfow7jAeXg" target="_blank" rel="noopener">—</a></div><div class="stat-label">Monthly Listeners</div></div>
-            <div><div class="stat-num"><a class="stat-link" href="https://instagram.com/fysanity" target="_blank" rel="noopener">—</a></div><div class="stat-label">IG Followers</div></div>
+            <div><div class="stat-num"><a class="stat-link" href="https://open.spotify.com/artist/6BXDSuZj9ATCDfow7jAeXg" target="_blank" rel="noopener">542</a></div><div class="stat-label">Monthly Listeners</div></div>
+            <div><div class="stat-num"><a class="stat-link" href="https://instagram.com/fysanity" target="_blank" rel="noopener">3.6K</a></div><div class="stat-label">IG Followers</div></div>
           </div>
           <div class="card-actions">
             <button class="btn btn-gold" data-book="Twin Sanity">Book Twin Sanity</button>
             <a class="card-ig" href="https://instagram.com/fysanity" target="_blank" rel="noopener" aria-label="Instagram">↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="artist">
+        <div class="card-photo"><span class="card-tag artist">Artist</span><img src="https://itscodeway.com/sane.jpg" alt="SANE" loading="lazy" /></div>
+        <div class="card-body">
+          <h3 class="card-name">SANE</h3>
+          <div class="card-role">Trinibad / Dancehall Artist · Trinidad &amp; Tobago 🇹🇹</div>
+          <div class="card-stats">
+            <div><div class="stat-num"><a class="stat-link" href="https://open.spotify.com/artist/56rcsrgX3v0IAuoxr4V7A6" target="_blank" rel="noopener">1K</a></div><div class="stat-label">Monthly Listeners</div></div>
+            <div><div class="stat-num"><a class="stat-link" href="https://www.instagram.com/sanemusiq" target="_blank" rel="noopener">3.4K</a></div><div class="stat-label">IG Followers</div></div>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-gold" data-book="SANE">Book SANE</button>
+            <a class="card-ig" href="https://www.instagram.com/sanemusiq" target="_blank" rel="noopener" aria-label="Instagram">↗</a>
           </div>
         </div>
       </article>
@@ -916,7 +959,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
     <div class="roster-group-head">
       <h3 class="roster-group-title">Music videos</h3>
       <span class="roster-line"></span>
-      <span class="roster-count">06</span>
+      <span class="roster-count">08</span>
     </div>
     <div class="video-grid">
       <figure class="video-card">
@@ -936,6 +979,14 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
         <figcaption class="video-cap"><span class="video-artist">Nessa Preppy</span><span class="video-title">Live performance</span></figcaption>
       </figure>
       <figure class="video-card">
+        <div class="video-frame"><iframe src="https://www.youtube.com/embed/JnzS-wbnaMY?rel=0" title="SANE, Twinsanity — RockSt@r Life" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <figcaption class="video-cap"><span class="video-artist">SANE x Twinsanity</span><span class="video-title">RockSt@r Life</span></figcaption>
+      </figure>
+      <figure class="video-card">
+        <div class="video-frame"><iframe src="https://www.youtube.com/embed/oZDZjBm0lq4?rel=0" title="SANE — FullyBad" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <figcaption class="video-cap"><span class="video-artist">SANE</span><span class="video-title">FullyBad</span></figcaption>
+      </figure>
+      <figure class="video-card">
         <div class="video-frame"><iframe src="https://www.youtube.com/embed/y0gDxB42gsQ?rel=0" title="BRG Hollywood" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
         <figcaption class="video-cap"><span class="video-artist">BRG Hollywood</span><span class="video-title">Latest release</span></figcaption>
       </figure>
@@ -948,7 +999,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
     <div class="roster-group-head" style="margin-top:54px;">
       <h3 class="roster-group-title">Listen on Spotify</h3>
       <span class="roster-line"></span>
-      <span class="roster-count" id="spotifyCount">06</span>
+      <span class="roster-count" id="spotifyCount">07</span>
     </div>
     <div class="spotify-search-wrap">
       <div class="spotify-chip-row" id="spotifyChips">
@@ -957,6 +1008,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
         <button type="button" class="who-chip" data-embed="artist/1KKODhZL6H6AoHOaoOvxSh">BRG Hollywood</button>
         <button type="button" class="who-chip" data-embed="artist/6Nnnxrya0GqNZ5KHDgktoh">Tha Fatha</button>
         <button type="button" class="who-chip" data-embed="artist/6BXDSuZj9ATCDfow7jAeXg">Twin Sanity</button>
+        <button type="button" class="who-chip" data-embed="artist/56rcsrgX3v0IAuoxr4V7A6">SANE</button>
         <button type="button" class="who-chip" data-embed="artist/18QglUrNr3pUVMKlYXEylF">DJ Prime</button>
       </div>
       <div class="spotify-wrap">
@@ -987,7 +1039,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
         <figcaption class="video-cap"><span class="video-artist">DJ Prime</span><span class="video-title">In the mix</span></figcaption>
       </figure>
       <figure class="video-card">
-        <div class="video-frame"><video controls muted playsinline preload="metadata" poster="https://itscodeway.com/prime1.jpg"><source src="https://itscodeway.com/prime-frequency-clip.mp4" type="video/mp4" /></video></div>
+        <div class="video-frame"><video controls muted playsinline preload="metadata" poster="https://itscodeway.com/prime-frequency-thumb.jpg"><source src="https://itscodeway.com/prime-frequency-clip.mp4" type="video/mp4" /></video></div>
         <figcaption class="video-cap"><span class="video-artist">DJ Prime</span><span class="video-title">Frequency — Live mix</span><a href="https://www.youtube.com/watch?v=ALCc3OQbEuE" target="_blank" rel="noopener" style="font-size:12px;color:var(--gold);text-decoration:none;white-space:nowrap;">Full set ↗</a></figcaption>
       </figure>
       <figure class="video-card">
@@ -1117,6 +1169,7 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
             <button type="button" class="who-chip" data-artist="BRG Hollywood">BRG Hollywood</button>
               <button type="button" class="who-chip" data-artist="Tha Fatha">Tha Fatha</button>
               <button type="button" class="who-chip" data-artist="Twin Sanity">Twin Sanity</button>
+            <button type="button" class="who-chip" data-artist="SANE">SANE</button>
             <button type="button" class="who-chip" data-artist="Nessa Preppy">Nessa Preppy</button>
             <button type="button" class="who-chip" data-artist="DJ Kalli">DJ Kalli</button>
             <button type="button" class="who-chip" data-artist="Sal Infrared">Sal Infrared</button>
@@ -1182,28 +1235,33 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
       <div class="metric-row">
         <div class="metric-who"><span class="metric-tag artist">Artist</span><h3>Tha Fatha</h3><span class="metric-role">Trinidad &amp; Tobago</span></div>
         <div class="metric-figs">
-          <div class="fig muted"><div class="fig-n"><a class="stat-link" href="https://open.spotify.com/artist/6Nnnxrya0GqNZ5KHDgktoh" target="_blank" rel="noopener">Verified</a></div><div class="fig-l">Spotify artist</div></div>
+          <div class="fig"><div class="fig-n"><a class="stat-link" href="https://open.spotify.com/artist/6Nnnxrya0GqNZ5KHDgktoh" target="_blank" rel="noopener">4.5K</a></div><div class="fig-l">Spotify / mo</div></div>
+          <div class="fig"><div class="fig-n">301K+</div><div class="fig-l">Top track streams</div></div>
           <div class="fig muted"><div class="fig-n"><a class="stat-link" href="https://instagram.com/thefatha" target="_blank" rel="noopener">@thefatha</a></div><div class="fig-l">Instagram</div></div>
-          <div class="fig muted"><div class="fig-n">—</div><div class="fig-l">Monthly listeners · add</div></div>
           <div class="fig muted"><div class="fig-n">—</div><div class="fig-l">Followers · add</div></div>
         </div>
       </div>
       <div class="metric-row">
-        <div class="metric-who"><span class="metric-tag artist">Artist</span><h3>BRG Hollywood</h3><span class="metric-role">Los Angeles, CA</span></div>
+        <div class="metric-who"><span class="metric-tag artist">Artist</span><h3>BRG Hollywood</h3><span class="metric-role">Sint Maarten / Atlanta</span></div>
         <div class="metric-figs">
-          <div class="fig muted"><div class="fig-n"><a class="stat-link" href="https://open.spotify.com/artist/1KKODhZL6H6AoHOaoOvxSh" target="_blank" rel="noopener">Verified</a></div><div class="fig-l">Spotify artist</div></div>
-          <div class="fig muted"><div class="fig-n"><a class="stat-link" href="https://instagram.com/brghollywood" target="_blank" rel="noopener">@brghollywood</a></div><div class="fig-l">Instagram</div></div>
-          <div class="fig muted"><div class="fig-n">—</div><div class="fig-l">Monthly listeners · add</div></div>
-          <div class="fig muted"><div class="fig-n">—</div><div class="fig-l">Followers · add</div></div>
+          <div class="fig"><div class="fig-n"><a class="stat-link" href="https://open.spotify.com/artist/1KKODhZL6H6AoHOaoOvxSh" target="_blank" rel="noopener">132.2K</a></div><div class="fig-l">Spotify / mo</div></div>
+          <div class="fig"><div class="fig-n"><a class="stat-link" href="https://instagram.com/brghollywood" target="_blank" rel="noopener">14.8K</a></div><div class="fig-l">Instagram</div></div>
         </div>
       </div>
       <div class="metric-row">
         <div class="metric-who"><span class="metric-tag artist">Artist</span><h3>Twin Sanity</h3><span class="metric-role">Caribbean Artist</span></div>
         <div class="metric-figs">
-          <div class="fig muted"><div class="fig-n"><a class="stat-link" href="https://open.spotify.com/artist/6BXDSuZj9ATCDfow7jAeXg" target="_blank" rel="noopener">Verified</a></div><div class="fig-l">Spotify artist</div></div>
-          <div class="fig muted"><div class="fig-n"><a class="stat-link" href="https://instagram.com/fysanity" target="_blank" rel="noopener">@fysanity</a></div><div class="fig-l">Instagram</div></div>
-          <div class="fig muted"><div class="fig-n">—</div><div class="fig-l">Monthly listeners · add</div></div>
-          <div class="fig muted"><div class="fig-n">—</div><div class="fig-l">Followers · add</div></div>
+          <div class="fig"><div class="fig-n"><a class="stat-link" href="https://open.spotify.com/artist/6BXDSuZj9ATCDfow7jAeXg" target="_blank" rel="noopener">542</a></div><div class="fig-l">Spotify / mo</div></div>
+          <div class="fig"><div class="fig-n"><a class="stat-link" href="https://instagram.com/fysanity" target="_blank" rel="noopener">3.6K</a></div><div class="fig-l">Instagram</div></div>
+        </div>
+      </div>
+      <div class="metric-row">
+        <div class="metric-who"><span class="metric-tag artist">Artist</span><h3>SANE</h3><span class="metric-role">Trinidad &amp; Tobago</span></div>
+        <div class="metric-figs">
+          <div class="fig"><div class="fig-n"><a class="stat-link" href="https://open.spotify.com/artist/56rcsrgX3v0IAuoxr4V7A6" target="_blank" rel="noopener">1K</a></div><div class="fig-l">Spotify / mo</div></div>
+          <div class="fig"><div class="fig-n">17.5K+</div><div class="fig-l">Top track streams</div></div>
+          <div class="fig"><div class="fig-n"><a class="stat-link" href="https://www.instagram.com/sanemusiq" target="_blank" rel="noopener">3.4K</a></div><div class="fig-l">Instagram</div></div>
+          <div class="fig"><div class="fig-n">6.9K</div><div class="fig-l">Top video views</div></div>
         </div>
       </div>
       <div class="metric-row">
